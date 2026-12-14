@@ -18,7 +18,7 @@ def home():
         <title>Bookstore Python</title>
     </head>
     <body>
-        <h1>BOOKSTORE PYTHON</h1>
+        <h1>BOOKSTORE PYTHON - CI/CD SUCCESS</h1>
         <h2>Danh sách sách</h2>
         <ul>
         {% for book in books %}
